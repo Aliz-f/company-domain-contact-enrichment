@@ -1,5 +1,7 @@
 # Company Domain + Contact Enrichment Pipeline
 
+**Project context:** Independent public technical implementation inspired by my previous backend and agentic AI work at Aminyx (2026). This repository is not company source code or a claim of production performance.
+
 This project enriches Companies House style company records by:
 
 1. Cleaning and normalizing company names
@@ -39,7 +41,7 @@ This avoids the common bug where both Phase 8 and the runner try to write the sa
 
 ## Features
 
-* 8-phase pipeline with deterministic behavior and checkpoints (`output/phase{p}.jsonl`)
+* Nine indexed phases (0–8) with deterministic behavior and checkpoints (`output/phase{p}.jsonl`)
 * Deterministic candidate generation and domain resolution
 * Fast validation using DNS + HTTP heuristics (parked/directory detection)
 * Crawling with strict limits and filtering to extract contact info
